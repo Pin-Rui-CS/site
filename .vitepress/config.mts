@@ -1,28 +1,17 @@
 import { defineConfig } from 'vitepress'
 
-// https://vitepress.dev/reference/site-config
 export default defineConfig({
-  title: "Pin Rui",
-  description: "Personal Website",
+  title: 'Pin Rui',
+  description: 'Personal site of Ho Pin Rui',
   themeConfig: {
-    // https://vitepress.dev/reference/default-theme-config
     nav: [
-      { text: 'Home', link: '/' },
-      { text: 'Examples', link: '/markdown-examples' }
+      { text: 'About', link: '/about' },
+      { text: 'Projects', link: '/projects' },
+      { text: 'Log', link: '/log' }
     ],
-
-    sidebar: [
-      {
-        text: 'Examples',
-        items: [
-          { text: 'Markdown Examples', link: '/markdown-examples' },
-          { text: 'Runtime API Examples', link: '/api-examples' }
-        ]
-      }
-    ],
-
     socialLinks: [
-      { icon: 'github', link: 'https://github.com/vuejs/vitepress' }
+      { icon: 'github', link: 'https://github.com/Pin-Rui-CS' }
+      // TODO: LinkedIn, e.g. { icon: 'linkedin', link: '...' }
     ]
   }
 })
