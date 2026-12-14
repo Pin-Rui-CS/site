@@ -17,10 +17,10 @@ Before you continue reading, as you can tell, I am not close to being highest on
 As you are improving your research pipeline, it is always important to deal with edge cases that are likely to cost your heavily.
 
 **Example 1:**
-![Really bad question](/public/images/metaculus/poorly_forecasted_qn.png)
+![Really bad question](/images/metaculus/poorly_forecasted_qn.png)
 This was an especially bad performance from my bot. To be honest, I can't remember what was the exact cause of the problem. The sample forecast bot provided by Metaculus would have probably dealt with unit issues but don't be too surprised if some questions cost you heavily.
 
-![they tried](/public/images/metaculus/cheese.png)
+![they tried](/images/metaculus/cheese.png)
 I remember faintly that some other bots were clever and realised that certain resolution webpages have a different number of significant figures (SF) from what Metaculus used in the numeric/discrete question. As such, they assumed that the result can only be resolved to the SF shown on the resolution source. Unfortunately, their prediction didn't really pay off.
 
 Besides unit issues, there are cases for numeric questions which involve counting the number of tornadoes/boats/encounters/etc and often times, there would already be a lower bound. Giving your LLM model the ability to choose a lower bound would make your forecast much better.
