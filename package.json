@@ -22,6 +22,7 @@
   },
   "homepage": "https://github.com/Pin-Rui-CS/site#readme",
   "devDependencies": {
+    "@types/node": "^26.6.12",
     "vitepress": "^1.6.4"
   }
 }

@@ -1,15 +1,11 @@
 ---
-layout: home
-
-hero:
-  name: "Ho Pin Rui"
-  text: "Computer Science @ NUS"
-  # tagline: TODO
-  actions:
-    - theme: brand
-      text: Projects
-      link: /projects
-    - theme: alt
-      text: Log
-      link: /log
+aside: false
 ---
+
+# Ho Pin Rui
+
+Hi, I'm currently a Year 1 Computer Science undergraduate at NUS (School of Computing)
+
+- [Projects](/projects/)
+- [Modules](/modules)
+- [GitHub](https://github.com/Pin-Rui-CS)
