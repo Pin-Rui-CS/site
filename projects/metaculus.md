@@ -9,12 +9,12 @@
 ## Personal Advice for Botmakers
 
 ::: info so ehm...
-Before you continue reading, as you can tell, I am not close to being highest on the leaderboard and there are many first-timers who entered the tournament in the past few months who have hugely outperformed me. As such, take my advice with a grain of salt. Not everything may apply to you. Your bot will be different from mine. If you agree/disagree on any of the points above, I would love to hear your thoughts so just drop me a DM.
+Before you continue reading, as you can tell, I am not close to being highest on the leaderboard and there are many first-timers who entered the tournament in the past few months who have hugely outperformed me. As such, take my advice with a grain of salt. Not everything may apply to you. Your bot will be different from mine. If you agree/disagree on any of the points below, I would love to hear your thoughts so just drop me a DM.
 :::
 
 ### 1. Take care of edge cases
 
-As you are improving your research pipeline, it is always important to deal with edge cases that are likely to cost your heavily.
+As you are improving your research pipeline, it is always important to deal with edge cases that are likely to cost you heavily.
 
 **Example 1:**
 ![Really bad question](/images/metaculus/poorly_forecasted_qn.png)
